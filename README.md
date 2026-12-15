@@ -35,6 +35,18 @@ npm run dev
 
 Build and type-check with `npm run build`.
 
+## Deploy to Firebase Hosting
+
+The Firebase Hosting public directory is `dist`, and unknown paths are rewritten
+to the app entry point so React Router routes work on direct visits.
+
+```sh
+npm run build
+firebase deploy --only hosting
+```
+
+Select your Firebase project with `firebase use --add` before the first deploy.
+
 ## Brand and content notes
 
 The visual direction is inspired by the supplied navy-and-metallic-gold workshop poster.

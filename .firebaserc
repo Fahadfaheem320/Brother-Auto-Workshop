@@ -1,1 +1,7 @@
-{}
+{
+  "projects": {
+    "staging": "gen-lang-client-0595312663"
+  },
+  "targets": {},
+  "etags": {}
+}
